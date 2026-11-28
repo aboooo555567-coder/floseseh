@@ -221,7 +221,7 @@
       "report_payment_source": "unlimited",
       "points": 10000,
       "balance_points": 10000,
-      "subscriptionDays": 306,
+      "subscriptionDays": 292,
       "subscription_start_date": "2026-09-15T00:00:00.000Z",
       "subscription_end_date": "2027-09-15T23:59:59.999Z",
       "subscriptionExpires": "2027-09-15T23:59:59.999Z",
@@ -854,10 +854,10 @@
       "referredBy": null,
       "referralsCount": 0,
       "referralPoints": 0,
-      "updatedAt": "2026-11-14T12:48:32.731Z",
+      "updatedAt": "2026-11-28T15:02:27.169Z",
       "reportsCount": 19,
-      "daysRemaining": 306,
-      "daysUsed": 60
+      "daysRemaining": 292,
+      "daysUsed": 74
     },
     "8337606751": {
       "points": 35,
@@ -2785,8 +2785,8 @@
       "trialUsed": true
     },
     "8395295521": {
-      "points": 0,
-      "balance_points": 0,
+      "points": 20,
+      "balance_points": 20,
       "subscriptionDays": 0,
       "subscriptionExpires": null,
       "subscription_end_date": null,
@@ -2799,10 +2799,36 @@
       "referredBy": null,
       "referralsCount": 0,
       "referralPoints": 0,
-      "updatedAt": "2026-11-28T14:20:59.535Z"
+      "updatedAt": "2026-11-28T15:02:36.815Z",
+      "subscription_start_date": "2026-11-28T14:20:59.535Z",
+      "daysRemaining": 0,
+      "daysUsed": 0,
+      "reportsCount": 0
     }
   },
   "transactions": [
+    {
+      "id": "tx_1795878156815_kynw3j",
+      "timestamp": "2026-11-28T15:02:36.815Z",
+      "admin_chat_id": "7853478744",
+      "target_chat_id": "8395295521",
+      "operation": "add_points",
+      "amount": 10,
+      "previous_value": "10",
+      "new_value": "20",
+      "details": "شحن سريع (زر تيليجرام (إشعار المالك)): حزمة 10 نقاط"
+    },
+    {
+      "id": "tx_1795878148424_dzsg8h",
+      "timestamp": "2026-11-28T15:02:28.424Z",
+      "admin_chat_id": "7853478744",
+      "target_chat_id": "8395295521",
+      "operation": "add_points",
+      "amount": 10,
+      "previous_value": "0",
+      "new_value": "10",
+      "details": "شحن سريع (زر تيليجرام (إشعار المالك)): حزمة 10 نقاط"
+    },
     {
       "id": "tx_1794513387138_0r5qak",
       "timestamp": "2026-11-12T19:56:27.138Z",
