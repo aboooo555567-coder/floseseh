@@ -2785,8 +2785,8 @@
       "trialUsed": true
     },
     "8395295521": {
-      "points": 20,
-      "balance_points": 20,
+      "points": 30,
+      "balance_points": 30,
       "subscriptionDays": 0,
       "subscriptionExpires": null,
       "subscription_end_date": null,
@@ -2799,7 +2799,7 @@
       "referredBy": null,
       "referralsCount": 0,
       "referralPoints": 0,
-      "updatedAt": "2026-11-28T15:02:36.815Z",
+      "updatedAt": "2026-11-28T15:05:25.191Z",
       "subscription_start_date": "2026-11-28T14:20:59.535Z",
       "daysRemaining": 0,
       "daysUsed": 0,
@@ -2807,6 +2807,17 @@
     }
   },
   "transactions": [
+    {
+      "id": "tx_1795878325191_wh34r6",
+      "timestamp": "2026-11-28T15:05:25.191Z",
+      "admin_chat_id": "7853478744",
+      "target_chat_id": "8395295521",
+      "operation": "add_points",
+      "amount": 10,
+      "previous_value": "20",
+      "new_value": "30",
+      "details": "شحن سريع (زر تيليجرام (إشعار المالك)): حزمة 10 نقاط"
+    },
     {
       "id": "tx_1795878156815_kynw3j",
       "timestamp": "2026-11-28T15:02:36.815Z",
