@@ -3157,6 +3157,7 @@ app.post('/api/admin/package', async (req, res) => {
 // --- Inquiry Endpoints ---
 // مطابقة للمستودع المرجعي alehtiat-almorish: /inquiry يخدم صفحة الاستعلام بنمط منصة صحة (Cairo)
 app.get(['/inquiry', '/inquiries/slenquiry', '/slenquiry'], (req, res) => {
+    res.set('Cache-Control', 'no-store');
     res.sendFile(path.join(__dirname, 'inquiry.html'));
 });
 app.get('/verify', (req, res) => {
