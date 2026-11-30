@@ -2324,7 +2324,7 @@
       "report_payment_source": "points",
       "points": 0,
       "balance_points": 0,
-      "subscriptionDays": 20,
+      "subscriptionDays": 2,
       "subscription_start_date": "2026-11-02T13:11:03.686Z",
       "subscription_end_date": "2026-12-02T13:11:03.686Z",
       "subscriptionExpires": "2026-12-02T13:11:03.686Z",
@@ -2637,9 +2637,9 @@
       "referredBy": null,
       "referralsCount": 0,
       "referralPoints": 0,
-      "updatedAt": "2026-11-12T20:08:38.777Z",
-      "daysRemaining": 20,
-      "daysUsed": 10,
+      "updatedAt": "2026-11-30T20:38:47.678Z",
+      "daysRemaining": 2,
+      "daysUsed": 28,
       "reportsCount": 8
     },
     "8702027800": {
